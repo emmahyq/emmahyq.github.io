@@ -1,47 +1,12 @@
-@font-face {
-    font-family: 'Archivo';
-    src: url(fonts/Archivo-Regular.otf);
-    font-weight: 400;
-}
-
-@font-face {
-    font-family: 'Archivo';
-    src: url(fonts/Archivo-Light.otf);
-    font-weight: 300;
-}
-
-@font-face {
-    font-family: 'Minion Pro';
-    src: url(fonts/MinionPro-Regular.otf);
-    font-weight: 400;
-}
-
-@font-face {
-    font-family: 'Minion Pro';
-    src: url(fonts/MinionPro-It.otf);
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'Minion Pro';
-    src: url(fonts/MinionPro-Medium.otf);
-    font-weight: 500;
-}
-
-@font-face {
-    font-family: 'Minion Pro';
-    src: url(fonts/MinionPro-Semibold.otf);
-    font-weight: 600;
-}
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
 :root {
-    --bg-color: #eaeeff;
-    --text-color: #091c33;
-    --accent-color: #4551fc;
-    --text2-color: #6166b0;
-    --blur-color: #5a64eb;
-    --accent2-color: #2b38ec;
-    --underline-color: #7b84ff;
+    --bg-color: #0C0E1B;
+    --text-color: #fff;
+    --accent-color: #C1BBFF;
+    --text2-color: #7E8196;
+    --accent2-color: #D4D1FF;
   }
 
   ::-moz-selection { /* firefox */
@@ -64,7 +29,6 @@ body {
   
 
 a {
-    font-weight: 400;
     transition: all 200ms ease;
     color: inherit;
 }
@@ -90,7 +54,7 @@ img {
     min-height: 97.8vh;
     color: var(--text-color);
     padding: 0.5em 1.4em 0;
-    max-width: 60rem;
+    max-width: 40rem;
     margin: auto;
 }
 
@@ -161,8 +125,8 @@ img {
     row-gap: 0.2em;
     column-gap: 1.3em;
     font-size: calc(14px + 0.4vmin);
-    font-family: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Ubuntu', 'Helvetica Neue', 'Arial', 'Helvetica', sans-serif;
-    font-weight: 400; 
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Ubuntu', 'Helvetica Neue', 'Arial', 'Helvetica', sans-serif;
+    font-weight: 450; 
 }
 
 .links > p {
@@ -170,8 +134,8 @@ img {
 }
 
 .links > p > a {
-    text-decoration: underline;
-    text-decoration-color: var(--underline-color);
+    color: var(--accent-color);
+    text-decoration: none;
     text-decoration-thickness: 0.12em;
 }
 
@@ -187,12 +151,6 @@ img {
 
   #name-col {
     white-space: wrap;
-  }
-}
-
-@media (pointer: coarse) {
-  #cursor-blur {
-    display: none;
   }
 }
 
@@ -214,29 +172,37 @@ img {
   justify-content: center;
 }
 
+hr.left-long {
+  width: 90px;
+  color: var(--text-color);
+  margin-left: 0;
+  margin-right: auto;
+  margin-top: 1.5em;
+  margin-bottom: 1.5em;
+  border-top: 1px;
+}
+
+hr.left {
+  width: 50px;
+  color: var(--text-color);
+  margin-left: 0;
+  margin-right: auto;
+  margin-top: 1.5em;
+  margin-bottom: 1.5em;
+  border-top: 1px;
+}
+
 .header {
     margin-top: 3.9em;
     margin-bottom: 1.3em;
 }
 
-.text-top {
-    font-family: 'Minion Pro', -apple-system, BlinkMacSystemFont, 'Times New Roman', serif;
-    font-size: calc(15px + 0.6vmin);
-    font-weight: 400;  
-}
-
-.text-bottom {
-    margin-top: 1em;
-    font-family: 'Dank Mono', 'Roboto Mono', -apple-system, BlinkMacSystemFont, 'Courier New', 'Courier', monospace;
-    font-size: calc(12px + 0.5vmin);
-}
-
 .text-body {
-    font-size: calc(15px + 0.5vmin);
-    line-height: calc(22px + 0.7vmin);
+    font-size: calc(14px + 0.5vmin);
+    line-height: calc(21px + 0.7vmin);
 
-    font-family: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Ubuntu', 'Helvetica Neue', 'Arial', 'Helvetica', sans-serif;
-    font-weight: 400;  
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Ubuntu', 'Helvetica Neue', 'Arial', 'Helvetica', sans-serif;
+    font-weight: 450;  
 }
 
 .text-body > p {
@@ -249,34 +215,34 @@ img {
 }
 
 .text-body > p > a, .text-body > ul > li > a {
-    text-decoration: underline;
-    text-decoration-color: var(--underline-color);
+    color: var(--accent-color);
+    text-decoration: none;
     text-decoration-thickness: 0.12em;
 }
 
 @media (pointer: fine) {
   .text-body > p > a:hover, .text-body > ul > li > a:hover {
-      color: var(--accent-color);
+      color: var(--accent2-color);
   }
 
   .text-top > p > a:hover {
-      color: var(--accent-color);
+      color: var(--accent2-color);
   }
 
   .footer > p > a:hover {
-      color: var(--underline-color);
+      color: var(--accent2-color);
   }
 
   .links > p > a:hover {
-      color: var(--accent-color);
+      color: var(--accent2-color);
   }
 }
 
 .text-header {
-    font-family: 'Minion Pro', -apple-system, BlinkMacSystemFont, 'Times New Roman', serif;
+    font-family: 'EB Garamond', -apple-system, BlinkMacSystemFont, 'Times New Roman', serif;
     font-weight: 400;
-    color: var(--accent-color);
-    font-size: calc(30px + 0.6vmin);
+    color: var(--text-color);
+    font-size: calc(32px + 0.6vmin);
     margin-bottom: 0.38em;
     margin-top: 0;
     line-height: 100%;
@@ -287,7 +253,7 @@ img {
 }
 
 .text-subheader {
-    font-family: 'Minion Pro', -apple-system, BlinkMacSystemFont, 'Times New Roman', serif;
+    font-family: 'EB Garamond', -apple-system, BlinkMacSystemFont, 'Times New Roman', serif;
     font-weight: 400;
     color: var(--text2-color);
     font-size: calc(12px + 0.8vmin);
@@ -297,9 +263,9 @@ img {
 }
 
 .text-section {
-    font-family: 'Minion Pro', -apple-system, BlinkMacSystemFont, 'Times New Roman', serif;
+    font-family: 'EB Garamond', -apple-system, BlinkMacSystemFont, 'Times New Roman', serif;
     font-weight: 400;
-    color: var(--accent-color);
+    color: var(--text-color);
     font-size: calc(23px + 0.9vmin);
     margin-bottom: 0.32em;
     margin-top: 0;
@@ -317,14 +283,14 @@ img {
 }
 
 .footer {
-    font-family: 'Minion Pro', -apple-system, BlinkMacSystemFont, 'Times New Roman', serif;
-    padding-top: 1em;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Ubuntu', 'Helvetica Neue', 'Arial', 'Helvetica', sans-serif;
+    padding-top: 0.7em;
     color: var(--text2-color);
-    font-size: calc(13px + 0.4vmin);
+    font-size: calc(12px + 0.3vmin);
+    font-weight: 450;
 }
 
 .footer > p {
-    opacity: 0.6;
     margin-top: 0.1em;
     margin-bottom: 0.7em;
 }
@@ -335,34 +301,8 @@ img {
     text-decoration-thickness: 1.15px;
 }
 
-#cursor {
-    --size: 8px;
-    position: fixed;
-    top: calc(var(--size) / -2);
-    left: calc(var(--size) / -2);
-    width: var(--size);
-    height: var(--size);
-    background-color: white;
-    border-radius: 50%;
-    pointer-events: none;
-    transition: top 0.2s ease-out, left 0.2s ease-out, width 0.2s ease-out, height 0.2s ease-out, background-color 0.2s ease-out;
-    z-index: 999;
+.link-separator {
+    margin-left: 0.2em; 
+    margin-right: 0.2em;
+    font-weight: 850;
 }
-
-#cursor-blur {
-    --size: 50em;
-    position: fixed;
-    top: calc(var(--size) / -2);
-    left: calc(var(--size) / -2);
-    width: var(--size);
-    height: var(--size);
-    border-radius: 50%;
-    background-image: radial-gradient(var(--blur-color), var(--bg-color));
-    filter: blur(28px);
-    opacity: 0.05;
-    pointer-events: none;
-    transition: top 200ms ease-out, left 200ms ease-out, width 200ms ease-out, height 200ms ease-out, opacity 200ms ease-in;
-    z-index: -999;
-}
-
-
