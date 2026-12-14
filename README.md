@@ -1,2 +1,2 @@
 # hello :D
-visit my [personal website](https://emmahyq.github.io) 🎊
+visit my [personal webpage](https://emmahyq.github.io) 🎊
